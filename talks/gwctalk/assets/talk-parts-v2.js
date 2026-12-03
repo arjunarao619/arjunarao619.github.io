@@ -1,0 +1,1 @@
+export const TALK_PARTS=[{id:1,label:`Why “Earth Representations”?`},{id:2,label:`“Earth Embeddings”`},{id:3,label:`Planetary Feature Fields`},{id:4,label:`Continual Learning & Speed`}];export const PFF_SLIDES=[16,17,18,19,20,21,22,23,24,25,26,27,28];export const PFF_PART4_START=23;
