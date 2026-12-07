@@ -1,0 +1,137 @@
+/* Neural Earth Fields edition. */
+.pff-cover .title-copy { width: calc(100% - 116px); }
+.pff-cover h1 { white-space: nowrap; }
+.pff-layout.dialogue-slide main { display: flex; align-items: center; justify-content: center; }
+.dialogue-scene { width: 100%; margin: 0; }
+.dialogue-scene img { display: block; width: 100%; max-height: 430px; object-fit: contain; }
+
+.compute-dialogue .office-cartoon { margin: 0; }
+.dialogue-speakers { position: relative; height: 28px; margin-top: -22px; color: #555; font-size: 21px; font-weight: 500; }
+.dialogue-speakers span { position: absolute; transform: translateX(-50%); }
+.dialogue-speakers span:first-child { left: 26%; }
+.dialogue-speakers span:last-child { left: 72%; }
+
+.ssl-model-collage .ssl-collage-credit {
+  top: 18px;
+  right: 32px;
+  bottom: auto;
+  font-size: 12px;
+  z-index: 20;
+}
+
+.motivation-build.volume.evidence .build-credit { display: none; }
+
+.pff-cover .title-event {
+  margin: 30px 0 0;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--pff-muted);
+}
+
+.pff-layout .motivation-build .opening-copy h1 {
+  text-align: left;
+  font-size: 48px;
+}
+
+.pff-layout .motivation-build .build-content.imagery-scale h1 {
+  margin: 0;
+  text-align: left;
+  white-space: nowrap;
+  font-size: 38px;
+}
+
+/* Use the same heading and diagram scale as the PFF section. */
+.geospatial-inr-slide h1 { margin: 0; }
+.geo-inr-diagram { display: block; width: 100%; height: 260px; margin: 62px 0 0; }
+.geo-inr-citation {
+  position: absolute;
+  left: 58px;
+  right: 58px;
+  bottom: 30px;
+  color: #666;
+  font-size: 13px;
+  line-height: 1.35;
+  white-space: nowrap;
+  text-decoration: none;
+
+}
+
+.geo-inr-citation span { display: inline; }
+.geo-inr-citation span + span::before { content: ", "; }
+.positional-encoding-slide h1 { margin: 0; }
+.pe-quote { margin: 93px 15px 0; }
+.pff-layout .pe-quote blockquote {
+  padding: 0; margin: 0; border: 0; background: none;
+  color: #171717; font-size: 34px; font-weight: 400; line-height: 1.5;
+}
+.pe-quote p { margin: 28px 0 0; color: #666; font-size: 23px; }
+
+.geo-inr-stage { position: relative; margin-top: 62px; height: 260px; }
+.geo-inr-stage .geo-inr-diagram { margin: 0; }
+.geo-gap-circle { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+
+.geospatial-inr-slide h1, .positional-encoding-slide h1 { font-size: 28px; white-space: nowrap; }
+.geo-spectral-callout { position: absolute; top: -50px; left: 340px; width: 524px; }
+.geo-spectral-callout strong { display: block; font-size: 23px; font-weight: 600; }
+.pff-layout .geo-spectral-callout p { margin: 4px 0 0; font-size: 23px; line-height: 1.35; color: #171717; }
+.theory-quote-slide .pe-quote { margin-top: 135px; }
+
+/* Incremental coordinate-encoding examples, at the same scale as the INR diagram. */
+.encoding-slide h1 { margin: 0; font-size: 28px; white-space: nowrap; }
+.rff-stage, .sh-pipeline-stage { position: relative; margin-top: 62px; height: 260px; }
+.rff-stage .geo-inr-diagram, .sh-pipeline-stage .geo-inr-diagram { margin: 0; }
+.rff-result { position: absolute; left: 83.1%; top: 51px; width: 14.8%; aspect-ratio: 1; }
+.pff-layout .encoding-equation { position: absolute; left: 0; right: 0; top: -38px; margin: 0; text-align: center; font-size: 26px; line-height: 1.3; color: #171717; }
+.pff-layout .rff-sampling { position: absolute; left: 0; right: 0; top: 247px; margin: 0; text-align: center; font-size: 22px; color: #555; }
+.domain-figure { display: block; width: 100%; height: 280px; margin-top: 20px; }
+.pff-layout .domain-question { margin: 5px 0 0; text-align: center; font-size: 27px; color: #171717; }
+.encoding-slide .geo-inr-citation { bottom: 22px; }
+
+.pff-layout .rff-equation { top: -48px; width: 560px; height: 56px; object-fit: contain; margin: 0 auto; }
+.rff-sampling sub, .rff-sampling sup { font-size: 70%; }
+
+
+/* Same paper, same projection: global features become regional detail. */
+.localization-stage { position: relative; height: 382px; margin-top: 20px; }
+.localization-panel { position: absolute; top: 0; width: 300px; text-align: center; }
+.slepian-panel { left: 532px; }
+.pff-layout .localization-panel h2 { margin: 0 0 12px; font-size: 24px; font-weight: 400; line-height: 1.3; }
+.localization-panel img { display: block; width: 300px; height: 300px; object-fit: contain; }
+.pff-layout .localization-panel p { margin: 12px -40px 0; font-size: 23px; line-height: 1.3; color: #333; }
+.localization-arrow { position: absolute; left: 405px; top: 163px; font-size: 42px; font-weight: 300; color: #777; }
+
+.encoding-citations { position: absolute; left: 58px; right: 58px; bottom: 14px; }
+.encoding-citations a { display: block; font-size: 12px; line-height: 1.5; color: #666; white-space: nowrap; text-decoration: none; }
+.hybrid-encoding-slide { background: #fff !important; }
+.hybrid-encoding-gif { filter: brightness(1.086); position: absolute; left: 50px; top: 4px; width: 880px; height: auto; }
+.hybrid-encoding-label { position: absolute; left: 75px; top: 35px; }
+.hybrid-encoding-label strong { font-size: 27px; font-weight: 500; }
+.pff-layout .hybrid-encoding-label p { margin: 8px 0 0; font-size: 22px; }
+.hybrid-encoding-outline { position: absolute; left: 238px; top: 143px; width: 312px; height: 224px; border: 2px solid #c43e3e; border-radius: 48%; }
+.hybrid-interpolation-caveat { position: absolute; left: 75px; top: 399px; }
+.pff-layout .hybrid-interpolation-caveat p { font-size: 23px; line-height: 1.35; margin: 0 0 5px; }
+.hybrid-encoding-slide .geo-inr-citation { bottom: 15px; }
+.compression-chart { position: absolute; left: 65px; top: 118px; width: 455px; height: 380px; }
+.compression-chart img { width: 100%; height: 100%; }
+.compression-highlight { position: absolute; inset: 0; width: 100%; height: 100%; }
+.compression-takeaway { position: absolute; left: 554px; top: 226px; width: 365px; }
+.pff-layout .compression-takeaway p { margin: 0 0 16px; font-size: 25px; line-height: 1.35; }
+.pff-layout .compression-takeaway .compression-detail { font-size: 22px; }
+.pff-layout .compression-takeaway .compression-legend-note { font-size: 19px; color: #666; margin-top: 37px; }
+
+.dream-memory-card { display: block; width: 510px; height: 381px; object-fit: contain; margin: 20px auto 0; }
+.high-score-trucks { display: block; width: 100%; height: 380px; object-fit: contain; margin-top: 15px; }
+
+.appendix-divider { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+.pff-layout .appendix-divider h1 { margin: 0; font-size: 52px; }
+.pff-layout.memory-card-slide p.geo-inr-citation { margin: 0; font-size: 13px; }
+
+.pff-layout .bridge-question-aside { margin: 28px 0 0; font-size: 26px; line-height: 1.35; color: #555; }
+
+.pff-layout .thank-you-message { max-width: 760px; margin: 128px auto 0; font-size: 32px; line-height: 1.5; text-align: center; color: #171717; }
+
+.reasonable-anchor { position: relative; display: inline-block; }
+.reasonable-word { border-bottom: 1px solid #999; }
+.reasonable-anchor::after { content: ""; position: absolute; left: 50%; top: 100%; height: 30px; border-left: 1px solid #999; }
+.reasonable-callout { position: absolute; top: calc(100% + 38px); left: 50%; transform: translateX(-30%); width: 570px; text-align: left; font-size: 23px; line-height: 1.4; font-weight: 400; color: #666; white-space: nowrap; }

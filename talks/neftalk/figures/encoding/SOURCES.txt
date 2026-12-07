@@ -1,0 +1,42 @@
+Tancik et al. (NeurIPS 2020)
+Fourier Features Let Networks Learn High Frequency Functions in Low Dimensional Domains
+https://proceedings.neurips.cc/paper_files/paper/2020/file/55053683268957697aa39fba6f231c68-Paper.pdf
+Figure 1b: the two 512x512 image reconstructions are extracted unchanged from PDF page 2 (image objects 131 and 181). These are paper results, not simulations generated for the talk. The diagram around them is redrawn.
+
+Rußwurm et al. (ICLR 2024)
+Geographic Location Encoding with Spherical Harmonics and Sinusoidal Representation Networks
+https://arxiv.org/abs/2310.06743
+The sphere-versus-plane geometry motivation follows Section 2.
+
+Talk references supplied by the user:
+Marc Rußwurm, Earth Embeddings—Learning Mental Maps in Neural Nets, slides 22–28.
+Arjun Rao, University of Bonn Seminar, slides 17–18 (repeated location-encoding pipeline).
+
+The slide-15 Fourier mapping equation is reproduced from the authors' project page:
+https://bmild.github.io/fourfeat/img/gamma.png
+https://bmild.github.io/fourfeat/
+For the image example, v is a 2D column vector, B is m-by-2, and the sine and cosine blocks give 2m features. B entries are independent N(0,sigma^2), sampled once and held fixed. No kernel-normalization factor is used in this displayed coordinate-MLP convention.
+Figure identifiers are kept only in this asset-provenance record, never in the presentation citations.
+
+Rao et al. (ICML 2026)
+Localized, High-resolution Geographic Representations with Slepian Functions
+https://arxiv.org/abs/2602.00392
+The two globes are extracted unchanged from the first-page teaser (Figure 1) of arXiv v2: spherical-harmonics-globe.png is image object 112; hybrid-slepian-globe.png is image object 114. The red region marker is part of the original image. Other method panels and the shared amplitude colorbar are omitted; slide labels are typeset separately. Colors show signed amplitude, not prediction error. Both panels illustrate spatial allocation of basis detail, not a new experiment.
+The first build explains spherical harmonics as Fourier features on the sphere. The second introduces the hybrid of coarse global harmonics and fine regional Slepian features. Slepian concentration is not strict support; localization at fixed bandlimit does not create new frequencies. Mathematical background: Sections 2–3.2.
+
+Planetary Feature Fields are Scalable Earth Representations — Rao et al. (2026)
+https://arxiv.org/abs/2609.37784
+pff-method.gif: supplied directly by the user in this conversation; copied byte-for-byte, animation preserved. The annotations are separate presentation elements. The interpolation caveat is speaker interpretation, not a reported PFF experiment.
+
+Implicit Neural Representations for Image Compression — Strümpler et al. (ECCV 2022)
+https://arxiv.org/pdf/2112.04267v2
+compression-sine-screenshot.png: literal raster screenshot crop of PDF page 13, Figure 7(b), retaining all curves, axes, legend and Sine panel label. Rendered with pdftoppm at scale-to 3600, crop x=1400 y=520 width=800 height=668. Highlight is a separate SVG overlay at approximately 0.6 bpp, comparing JPEG to the None input-encoding baseline. The figure itself is not redrawn or altered. This is specifically the no-input-encoding sine network, not the paper's improved positional-encoding/meta-learning method.
+
+PS2 memory card photograph — Evan-Amos (2011), public domain.
+https://commons.wikimedia.org/wiki/File:PS2-8MB-Mem-Card.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/9/97/PS2-8MB-Mem-Card.jpg
+ps2-memory-card.jpg copied unchanged. Its original white background matches the presentation.
+
+f150-memory-cards.jpeg is the user-supplied Gemini-generated illustration, copied unchanged from Gemini_Generated_Image_3ip2r03ip2r03ip2 (1).jpeg. It is an illustration of four loaded trucks, not evidence for a new capacity calculation.
+
+PFF animation display: CSS brightness(1.086) maps the original off-white background (244,244,235) to white; the original GIF remains unchanged, with all 151 frames and timing preserved.

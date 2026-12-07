@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="210" viewBox="0 0 864 210" role="img" aria-labelledby="title desc">
+  <title id="title">Earth observation collections reach roughly exabyte scale</title>
+  <desc id="desc">807 petabytes in 2024 growing by roughly 100 petabytes per year to roughly 1 exabyte in 2026.</desc>
+  <g font-family="Helvetica Neue, Arial, sans-serif">
+    <text x="180" y="38" text-anchor="middle" fill="#666666" font-size="18">2024</text>
+    <text x="180" y="132" text-anchor="middle" fill="#171717" font-size="84" font-weight="500" letter-spacing="-3.5">807 <tspan font-size="44" letter-spacing="-1">PB</tspan></text>
+
+    <text x="432" y="84" text-anchor="middle" fill="#555555" font-size="19">+ ~100 PB / year</text>
+    <path d="M332 108 H532 M523 101 L533 108 L523 115" fill="none" stroke="#8ea398" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="684" y="38" text-anchor="middle" fill="#222222" font-size="18">2026</text>
+    <text x="684" y="136" text-anchor="middle" fill="#171717" font-size="96" font-weight="500" letter-spacing="-4">~1 <tspan font-size="52" letter-spacing="-1.5">EB</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 0 832 404" role="img" aria-label="Asking advisor for 234K dollars to host embeddings on AWS, 20K per year to maintain, and more for egress costs.">
+  <style>
+    .ink, .bubble { fill: none; stroke: #3b3b3b; stroke-width: 2.3px; stroke-linecap: round; stroke-linejoin: round; }
+    .bubble { fill: #ffffff; stroke-width: 2.1px; }
+    .room { fill: none; stroke: #d1d1d1; stroke-width: 1.5px; stroke-linecap: round; stroke-linejoin: round; }
+    .hosting-big-dialogue { fill: #1f1f1f; letter-spacing: -0.25px; font-family: "Helvetica Neue", Arial, sans-serif; font-size: 28px; }
+    .silence { letter-spacing: 4px; fill: #3b3b3b; font-family: "Helvetica Neue", Arial, sans-serif; font-size: 36px; }
+  </style>
+  <g class="room">
+    <path d="M70 396 Q340 398 558 395 M570 396 Q744 398 832 394"/>
+    <path d="M816 189 Q814 284 817 392"/>
+    <path d="M735 34 Q764 30 785 35 L784 91 Q758 95 735 90 Z"/>
+    <path d="M761 43 L761 63 L775 68"/>
+    <path d="M759 37 L760 40 M779 63 L783 63 M760 85 L760 89 M739 62 L743 62"/>
+  </g>
+  <path class="bubble" d="M42 6 Q324 0 612 6 Q644 7 646 35 L645 170 Q645 196 614 197 L302 196 L258 226 L268 196 L44 196 Q14 196 15 168 L16 35 Q14 8 42 6 Z"/>
+  <text class="hosting-big-dialogue" x="44" y="45">
+    <tspan x="44">I'd like an initial investment of <tspan font-weight="650">234K$</tspan></tspan>
+    <tspan x="44" dy="33">to host my SOTA embeddings on AWS,</tspan>
+    <tspan x="44" dy="33">and <tspan font-weight="650">20K$ per year</tspan> to maintain.</tspan>
+    <tspan x="44" dy="33">I <tspan font-style="italic" font-weight="550">might</tspan> also need a lot more</tspan>
+    <tspan x="44" dy="33">to support egress costs.</tspan>
+  </text>
+  <g transform="translate(22 -12)">
+    <path class="bubble" d="M623 137 Q660 132 700 137 Q716 138 715 154 L713 181 Q711 194 696 194 L670 193 L650 216 L655 193 L627 194 Q611 192 611 178 L611 153 Q611 140 623 137 Z"/>
+    <text class="silence" x="663" y="175" text-anchor="middle">...</text>
+  </g>
+  <g transform="translate(22 -16)">
+    <g class="ink">
+      <path d="M209 265 C204 242 219 228 237 230 C255 229 264 243 260 263 C257 279 243 288 227 281 C216 278 211 272 209 265 Z" fill="white"/>
+      <g stroke-width="1.7">
+        <path d="M208 252 Q202 234 219 228 Q241 221 256 234 M212 243 Q222 229 243 230 M216 247 Q229 234 254 237"/>
+        <path d="M207 246 Q200 251 207 256 Q200 261 207 266 Q200 271 207 276 Q202 281 205 285 M203 246 Q210 251 203 256 Q210 261 203 266 Q210 271 203 276 Q208 281 205 285 M202 286 L208 286 M205 287 L204 292"/>
+      </g>
+      <path d="M217 253 Q225 250 234 253 L233 262 Q224 266 217 260 Z M241 253 Q250 249 257 253 L254 262 Q246 265 241 260 Z M234 255 L241 255" stroke-width="1.6"/>
+      <path d="M238 260 L241 267 L235 268 M233 274 Q240 278 246 273" stroke-width="1.5"/>
+      <path d="M232 284 Q235 316 229 351 M233 299 Q259 310 278 303 L311 284 M309 285 L320 278 M310 287 L325 285 M311 289 L322 292"/>
+      <path d="M232 299 Q216 314 206 332 L190 327"/>
+      <path d="M230 351 Q214 380 198 408 L183 412 M231 352 Q248 380 260 407 L276 410"/>
+      <path d="M167 300 L191 296 L201 346 L176 350 Z M173 307 L192 304 M180 313 L193 310" fill="#fafafa" stroke-width="1.8"/>
+      <path d="M193 327 L185 324 M193 331 L185 329" stroke-width="1.8"/>
+    </g>
+    <g class="ink">
+      <path d="M611 319 L611 275 Q631 264 664 275 L670 335 M618 337 L613 393 M665 338 L680 394" stroke="#9e9e9e"/>
+      <path d="M620 241 C617 222 628 213 644 213 C661 212 671 224 668 241 C667 256 658 266 642 264 C629 263 622 253 620 241 Z" fill="white"/>
+      <path d="M622 229 Q626 213 640 217 M645 215 Q662 214 669 231"/>
+      <path d="M631 238 L635 238 M654 238 L658 238 M644 239 L642 247 L647 247 M639 254 L651 254" stroke-width="1.8"/>
+      <path d="M644 266 Q642 293 646 326 M644 280 L621 300 L596 302 M647 281 Q665 292 676 305 L696 305"/>
+      <path d="M647 327 L668 354 L666 396 L682 397 M647 329 L631 358 L631 398 L645 399"/>
+    </g>
+    <g class="ink">
+      <path d="M476 313 Q614 310 758 313 L762 322 Q621 324 474 322 Z" fill="white"/>
+      <path d="M493 324 L488 412 M745 324 L749 412 M491 331 L746 331"/>
+      <path d="M514 307 L501 266 Q501 262 506 263 L561 264 L574 307 Z M510 308 L587 308 L583 312 L512 312" fill="#f5f5f5" stroke-width="1.8"/>
+      <path d="M532 283 L543 284 L545 291 L534 291 Z" stroke="#bdbdbd" stroke-width="1.2"/>
+      <path d="M695 289 L717 289 L715 309 Q705 312 697 308 Z M718 293 Q732 291 729 300 Q727 305 717 303" fill="white" stroke-width="1.8"/>
+      <path d="M701 281 Q696 276 702 272 M711 280 Q706 274 712 268" stroke="#bdbdbd" stroke-width="1.4"/>
+      <path d="M609 309 L636 306 L663 308 M614 305 L637 303 L660 305" stroke="#9e9e9e" stroke-width="1.4"/>
+    </g>
+    <g class="ink" stroke-width="1.7">
+      <path d="M784 380 L818 380 L812 412 L790 412 Z" fill="#f5f5f5"/>
+      <path d="M800 379 Q804 353 799 330 M802 364 Q782 362 780 348 Q795 347 802 364 M801 351 Q817 348 820 335 Q805 335 801 351 M799 338 Q787 332 790 319 Q801 322 799 338" fill="white"/>
+    </g>
+  </g>
+</svg>

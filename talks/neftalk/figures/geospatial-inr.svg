@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 260" role="img" aria-labelledby="title desc">
+<title id="title">Geographic INR: location to field value</title>
+<desc id="desc">Longitude and latitude enter a coordinate neural network, which predicts a field value. Schematic based on Mai et al., A Review of Location Encoding for GeoAI.</desc>
+<g fill="none" stroke="#9e9e9e" stroke-width="1.8" stroke-linecap="square">
+<path d="M215 115H301M294 108L301 115L294 122"/>
+<path d="M558 115H644M637 108L644 115L637 122"/>
+</g>
+<text x="115" y="126" text-anchor="middle" fill="#171717" font-family="Helvetica Neue, Arial, sans-serif" font-size="29">(lon, lat)</text>
+<g stroke="#b8b8b8" stroke-width="1.2" fill="none">
+<path d="M364 79L430 69L496 115"/>
+<path d="M364 79L430 100L496 115"/>
+<path d="M364 79L430 130L496 115"/>
+<path d="M364 79L430 161L496 115"/>
+<path d="M364 115L430 69L496 115"/>
+<path d="M364 115L430 100L496 115"/>
+<path d="M364 115L430 130L496 115"/>
+<path d="M364 115L430 161L496 115"/>
+<path d="M364 151L430 69L496 115"/>
+<path d="M364 151L430 100L496 115"/>
+<path d="M364 151L430 130L496 115"/>
+<path d="M364 151L430 161L496 115"/>
+</g><g fill="#171717">
+<circle cx="364" cy="79" r="7.2"/>
+<circle cx="364" cy="115" r="7.2"/>
+<circle cx="364" cy="151" r="7.2"/>
+<circle cx="430" cy="69" r="7.2"/>
+<circle cx="430" cy="100" r="7.2"/>
+<circle cx="430" cy="130" r="7.2"/>
+<circle cx="430" cy="161" r="7.2"/>
+<circle cx="496" cy="115" r="7.2"/>
+</g>
+<text x="748" y="131" text-anchor="middle" fill="#171717" font-family="Georgia, serif" font-size="45" font-style="italic">ŷ</text>
+<g text-anchor="middle" fill="#171717" font-family="Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="550">
+<text x="115" y="221">Location</text>
+<text x="430" y="221">Neural network</text>
+<text x="748" y="221">Field value</text>
+</g></svg>

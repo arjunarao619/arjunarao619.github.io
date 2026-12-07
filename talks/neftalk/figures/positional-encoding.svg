@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 260" role="img" aria-labelledby="title desc">
+<title id="title">Add positional encoding before the neural network</title>
+<desc id="desc">The two geographic coordinates become a vector of d features. The learned network maps these features to a field value. Based on Mai et al., A Review of Location Encoding for GeoAI: Methods and Applications.</desc>
+<g fill="none" stroke="#9e9e9e" stroke-width="1.8">
+<path d="M155 115H222M215 108L222 115L215 122"/>
+<path d="M345 115H426M419 108L426 115L419 122"/>
+<path d="M654 115H727M720 108L727 115L720 122"/>
+</g>
+<text x="80" y="126" text-anchor="middle" fill="#171717" font-family="Helvetica Neue, Arial, sans-serif" font-size="29">(lon, lat)</text>
+<g fill="none" stroke="#171717" stroke-width="1.6">
+<path d="M265 55H257V159H265M305 55H313V159H305"/>
+</g>
+
+<rect x="271" y="63" width="28" height="12" fill="#a7a7a7" transform="translate(0 0)"/>
+<rect x="271" y="63" width="28" height="12" fill="#d7d7d7" transform="translate(0 20)"/>
+<rect x="271" y="63" width="28" height="12" fill="#777777" transform="translate(0 40)"/>
+<rect x="271" y="63" width="28" height="12" fill="#bfbfbf" transform="translate(0 60)"/>
+<text x="285" y="153" text-anchor="middle" fill="#555" font-family="Georgia, serif" font-size="24">⋮</text>
+<text x="285" y="185" text-anchor="middle" fill="#666" font-family="Helvetica Neue, Arial, sans-serif" font-size="20">d features</text>
+<g stroke="#b8b8b8" stroke-width="1.2" fill="none">
+<path d="M474 79L540 69L606 115"/>
+<path d="M474 79L540 100L606 115"/>
+<path d="M474 79L540 130L606 115"/>
+<path d="M474 79L540 161L606 115"/>
+<path d="M474 115L540 69L606 115"/>
+<path d="M474 115L540 100L606 115"/>
+<path d="M474 115L540 130L606 115"/>
+<path d="M474 115L540 161L606 115"/>
+<path d="M474 151L540 69L606 115"/>
+<path d="M474 151L540 100L606 115"/>
+<path d="M474 151L540 130L606 115"/>
+<path d="M474 151L540 161L606 115"/>
+</g><g fill="#171717">
+<circle cx="474" cy="79" r="7.2"/>
+<circle cx="474" cy="115" r="7.2"/>
+<circle cx="474" cy="151" r="7.2"/>
+<circle cx="540" cy="69" r="7.2"/>
+<circle cx="540" cy="100" r="7.2"/>
+<circle cx="540" cy="130" r="7.2"/>
+<circle cx="540" cy="161" r="7.2"/>
+<circle cx="606" cy="115" r="7.2"/>
+</g>
+<text x="790" y="131" text-anchor="middle" fill="#171717" font-family="Georgia, serif" font-size="45" font-style="italic">ŷ</text>
+<g text-anchor="middle" fill="#171717" font-family="Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="550">
+<text x="80" y="221">Location</text>
+<text x="285" y="221">Positional encoding</text>
+<text x="540" y="221">Neural network</text>
+<text x="790" y="221">Field value</text>
+</g></svg>

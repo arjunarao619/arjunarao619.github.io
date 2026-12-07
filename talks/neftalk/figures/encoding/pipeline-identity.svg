@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 260" role="img" aria-labelledby="title desc">
+<title id="title">Random Fourier features in the image-fitting pipeline</title>
+<desc id="desc">Pixel coordinates become sine and cosine features before entering the network. The output reconstruction is shown separately. Adapted from Tancik et al. (2020), Figure 1.</desc>
+<g fill="none" stroke="#9e9e9e" stroke-width="1.8">
+<path d="M155 115H222M215 108L222 115L215 122"/>
+<path d="M345 115H426M419 108L426 115L419 122"/>
+<path d="M654 115H700M693 108L700 115L693 122"/>
+</g>
+<text x="80" y="126" text-anchor="middle" fill="#171717" font-family="Helvetica Neue, Arial, sans-serif" font-size="29">(x, y)</text>
+<text x="285" y="126" text-anchor="middle" fill="#171717" font-family="Georgia, serif" font-size="36" font-style="italic">x</text>
+<g stroke="#b8b8b8" stroke-width="1.2" fill="none">
+<path d="M474 79L540 69L606 115"/>
+<path d="M474 79L540 100L606 115"/>
+<path d="M474 79L540 130L606 115"/>
+<path d="M474 79L540 161L606 115"/>
+<path d="M474 115L540 69L606 115"/>
+<path d="M474 115L540 100L606 115"/>
+<path d="M474 115L540 130L606 115"/>
+<path d="M474 115L540 161L606 115"/>
+<path d="M474 151L540 69L606 115"/>
+<path d="M474 151L540 100L606 115"/>
+<path d="M474 151L540 130L606 115"/>
+<path d="M474 151L540 161L606 115"/>
+</g><g fill="#171717">
+<circle cx="474" cy="79" r="7.2"/>
+<circle cx="474" cy="115" r="7.2"/>
+<circle cx="474" cy="151" r="7.2"/>
+<circle cx="540" cy="69" r="7.2"/>
+<circle cx="540" cy="100" r="7.2"/>
+<circle cx="540" cy="130" r="7.2"/>
+<circle cx="540" cy="161" r="7.2"/>
+<circle cx="606" cy="115" r="7.2"/>
+</g>
+
+<g text-anchor="middle" fill="#171717" font-family="Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="550">
+<text x="80" y="221">Location</text>
+<text x="285" y="221">No encoding</text>
+<text x="540" y="221">Neural network</text>
+<text x="780" y="221">Output image</text>
+</g></svg>
