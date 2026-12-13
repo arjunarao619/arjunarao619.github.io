@@ -673,7 +673,17 @@ input[type=checkbox] {
 
 .recent-reads-link:hover {
     color: #B71C1C;
+    background-color: transparent;
+    padding: 0;
+    margin: 0;
     text-decoration: underline;
+}
+
+.reading-sep {
+    margin: 0 12px;
+    color: #ccc;
+    font-size: 0.9em;
+    user-select: none;
 }
 
 @media (max-width: 767px) {
