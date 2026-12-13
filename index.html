@@ -15,9 +15,32 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-      gtag('config', 'G-L5H7086V4R', {
-        'anonymize_ip': true
-      });
+
+  // tag my own visits as internal so the "Internal Traffic" filter drops them.
+  // open the site once with ?internal=1 on each browser/device you use
+  // (?internal=0 undoes it). works from any wifi, unlike the IP rule.
+  (function () {
+    var params = new URLSearchParams(location.search);
+    var flag = params.get('internal');
+
+    try {
+      if (flag === '1') localStorage.setItem('ga_internal', '1');
+      if (flag === '0') localStorage.removeItem('ga_internal');
+    } catch (e) {}
+
+    // strip the param so it doesn't end up in page URLs
+    if (flag !== null) {
+      params.delete('internal');
+      var q = params.toString();
+      history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash);
+    }
+
+    var me = false;
+    try { me = localStorage.getItem('ga_internal') === '1'; } catch (e) {}
+
+    // anonymize_ip is gone on purpose, GA4 doesn't store IPs anyway
+    gtag('config', 'G-L5H7086V4R', me ? { traffic_type: 'internal' } : {});
+  })();
 </script>
 
     <!-- MathJax -->
@@ -461,6 +484,82 @@
               closeSidebarFunc();
             }
           });
+        })();
+      </script>
+
+      <!-- Analytics - extra events that enhanced measurement can't figure out by itself
+           (outbound clicks, the CV download and 90% scroll come from enhanced measurement) -->
+      <script>
+        (function () {
+          if (typeof gtag !== 'function') return;
+
+          // which paper got clicked, and whether it was [Paper], [Code], a coauthor, etc
+          var pubs = document.querySelector('.publications-section');
+          if (pubs) {
+            pubs.addEventListener('click', function (e) {
+              var a = e.target.closest('a[href]');
+              if (!a) return;
+
+              var row = a.closest('tr');
+              // titles sit in quotes in each row, so just grab that
+              var m = row && row.textContent.match(/["“]([^"”]+)["”]/);
+              var txt = a.textContent.trim();
+              // bracketed links like [Paper] / [Code] -> "paper" / "code", anything else is a person
+              var type = /^\[.*\]$/.test(txt) ? txt.slice(1, -1).toLowerCase() : 'coauthor';
+
+              gtag('event', 'publication_click', {
+                paper_title: m ? m[1].trim().slice(0, 100) : '(unknown)',
+                link_type: type,
+                link_domain: a.hostname
+              });
+            });
+          }
+
+          // which sections people actually look at. only counts if the section
+          // sits on screen for a sec, so fast scroll-pasts don't count
+          if ('IntersectionObserver' in window) {
+            var timers = {};
+            var io = new IntersectionObserver(function (entries) {
+              entries.forEach(function (en) {
+                var el = en.target;
+                var name = el.dataset.gaSection;
+                if (en.isIntersecting) {
+                  timers[name] = setTimeout(function () {
+                    gtag('event', 'section_view', { section_name: name });
+                    io.unobserve(el);
+                  }, 1000);
+                } else {
+                  clearTimeout(timers[name]);
+                }
+              });
+            }, { rootMargin: '0px 0px -30% 0px' });
+
+            document.querySelectorAll('#content .items').forEach(function (el) {
+              var h = el.querySelector('h2');
+              if (!h) return;
+              el.dataset.gaSection = h.textContent.trim();
+              io.observe(el);
+            });
+          }
+
+          // the "What I have been reading" sidebar: opens + which book gets clicked
+          var readsLink = document.getElementById('recent-reads-link');
+          if (readsLink) {
+            readsLink.addEventListener('click', function () {
+              gtag('event', 'reads_open');
+            });
+          }
+
+          var sidebar = document.getElementById('recent-reads-sidebar');
+          if (sidebar) {
+            sidebar.addEventListener('click', function (e) {
+              var a = e.target.closest('a[href]');
+              if (!a) return;
+              // link text is "title / author / subtitle" on separate lines, keep just the title
+              var title = a.textContent.trim().split('\n')[0].trim() || a.getAttribute('title') || a.href;
+              gtag('event', 'book_click', { book_title: title.slice(0, 100) });
+            });
+          }
         })();
       </script>
   </body>
