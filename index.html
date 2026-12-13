@@ -11,14 +11,7 @@
 
     <!-- Analytics - Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-L5H7086V4R"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-      gtag('config', 'G-L5H7086V4R', {
-        'anonymize_ip': true
-      });
-</script>
+<script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),function(){var a=new URLSearchParams(location.search),t=a.get("internal");try{"1"===t&&localStorage.setItem("ga_internal","1"),"0"===t&&localStorage.removeItem("ga_internal")}catch(a){}if(null!==t){a.delete("internal");var e=a.toString();history.replaceState(null,"",location.pathname+(e?"?"+e:"")+location.hash)}var n=!1;try{n="1"===localStorage.getItem("ga_internal")}catch(a){}gtag("config","G-L5H7086V4R",n?{traffic_type:"internal"}:{})}();</script>
 
     <!-- MathJax -->
 <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-MML-AM_HTMLorMML"></script>
@@ -465,5 +458,6 @@
           });
         })();
       </script>
+      <script>!function(){if("function"==typeof gtag){var t=document.querySelector(".publications-section");if(t&&t.addEventListener("click",function(t){var e=t.target.closest("a[href]");if(e){var n=e.closest("tr"),i=n&&n.textContent.match(/["\u201c]([^"\u201d]+)["\u201d]/),o=e.textContent.trim(),r=/^\[.*\]$/.test(o)?o.slice(1,-1).toLowerCase():"coauthor";gtag("event","publication_click",{paper_title:i?i[1].trim().slice(0,100):"(unknown)",link_type:r,link_domain:e.hostname})}}),"IntersectionObserver"in window){var e={},n=new IntersectionObserver(function(t){t.forEach(function(t){var i=t.target,o=i.dataset.gaSection;t.isIntersecting?e[o]=setTimeout(function(){gtag("event","section_view",{section_name:o}),n.unobserve(i)},1e3):clearTimeout(e[o])})},{rootMargin:"0px 0px -30% 0px"});document.querySelectorAll("#content .items").forEach(function(t){var e=t.querySelector("h2");e&&(t.dataset.gaSection=e.textContent.trim(),n.observe(t))})}var i=document.getElementById("recent-reads-link");i&&i.addEventListener("click",function(){gtag("event","reads_open")});var o=document.getElementById("recent-reads-sidebar");o&&o.addEventListener("click",function(t){var e=t.target.closest("a[href]");if(e){var n=e.textContent.trim().split("\n")[0].trim()||e.getAttribute("title")||e.href;gtag("event","book_click",{book_title:n.slice(0,100)})}})}}();</script>
   </body>
 </html>
