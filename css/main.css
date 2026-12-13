@@ -679,13 +679,6 @@ input[type=checkbox] {
     text-decoration: underline;
 }
 
-.reading-sep {
-    margin: 0 12px;
-    color: #ccc;
-    font-size: 0.9em;
-    user-select: none;
-}
-
 @media (max-width: 767px) {
     .reading-section {
         text-align: center;
